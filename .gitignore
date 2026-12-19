@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.cache/
+output/
+checkpoint-*/
+*.log
+/gen_data/ShareChat/
+/Llama-3.1-8B/
+/training-configs.json
